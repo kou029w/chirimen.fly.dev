@@ -1,2 +1,2 @@
-FROM binwiederhier/ntfy@sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d
+FROM binwiederhier/ntfy@sha256:08ef0c00ff7d0d6b2bbd706944fdd3e0da30f317905426ffbc76c3d73d33cb90
 CMD ["serve"]
